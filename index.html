@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Arena Partners — Client Offer Sheet</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #0D1B2A;
+  --navy2: #132336;
+  --navy3: #1A3050;
+  --gold: #B8943E;
+  --gold2: #D4A033;
+  --gold3: #C9A84C;
+  --gold-light: #EDD47A;
+  --cream: #F5EFE0;
+  --paper: #FAF6EE;
+  --ink: #1A1A1A;
+  --ink2: #3D3D3D;
+  --muted: #7A7060;
+  --smoke: #B0A898;
+  --rule: rgba(184,130,26,0.18);
+  --green: #1A6B3C;
+  --green-bg: rgba(26,107,60,0.08);
+  --red: #8B3030;
+  --red-bg: rgba(139,48,48,0.06);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--paper);
+  font-family: 'DM Sans', sans-serif;
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.7;
+}
+
+.page {
+  max-width: 940px;
+  margin: 0 auto;
+  padding: 0 48px;
+}
+
+/* ── COVER ── */
+.cover {
+  background: var(--navy);
+  padding: 60px 0;
+  position: relative;
+  overflow: hidden;
+}
+.cover::after {
+  content: '';
+  position: absolute;
+  right: -100px;
+  top: -100px;
+  width: 500px;
+  height: 500px;
+  border: 1px solid rgba(184,130,26,0.08);
+  transform: rotate(15deg);
+  pointer-events: none;
+}
+.cover-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 60px;
+}
+.cover-eyebrow {
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--gold2);
+  margin-bottom: 20px;
+}
+.cover h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 54px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.1;
+  margin-bottom: 8px;
+}
+.cover h1 em {
+  color: var(--gold-light);
+  font-style: italic;
+}
+.cover-sub {
+  font-size: 17px;
+  color: rgba(255,255,255,0.4);
+  margin-bottom: 8px;
+}
+.gold-rule {
+  height: 3px;
+  background: linear-gradient(to right, var(--gold), var(--gold2), var(--gold3), var(--gold2), var(--gold));
+}
+
+/* Stat cards */
+.stat-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  padding: 40px 60px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.stat-card {
+  background: var(--cream);
+  padding: 24px 20px;
+  text-align: center;
+}
+.stat-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 48px;
+  font-weight: 700;
+  color: var(--gold);
+  line-height: 1;
+}
+.stat-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-top: 6px;
+}
+
+/* ── SECTIONS ── */
+.section {
+  padding: 60px 0;
+  border-bottom: 1px solid var(--rule);
+}
+.section:last-child { border-bottom: none; }
+
+.section-eyebrow {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.section-eyebrow::before {
+  content: '';
+  width: 24px;
+  height: 1px;
+  background: var(--gold);
+}
+.section h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 38px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.15;
+  margin-bottom: 6px;
+}
+.section h2 em {
+  color: var(--gold);
+  font-style: italic;
+}
+.section-intro {
+  font-size: 17px;
+  color: var(--ink2);
+  max-width: 720px;
+  margin-bottom: 36px;
+  line-height: 1.75;
+}
+
+/* ── CLIENT PROFILE ── */
+.profile-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+.profile-stat {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+.profile-stat-num {
+  font-family: 'DM Mono', monospace;
+  font-weight: 500;
+  font-size: 16px;
+  color: var(--gold);
+  min-width: 60px;
+}
+.profile-stat-desc {
+  font-size: 15px;
+  color: var(--ink2);
+}
+
+.quote-box {
+  border-left: 3px solid var(--gold);
+  padding: 20px 28px;
+  margin: 32px 0;
+  background: rgba(184,130,26,0.04);
+}
+.quote-box blockquote {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  font-style: italic;
+  color: var(--ink);
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+.quote-box cite {
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  font-style: normal;
+}
+
+/* ── TWO PATHS ── */
+.paths-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 36px;
+}
+.path-card {
+  background: var(--navy);
+  padding: 36px;
+  position: relative;
+  overflow: hidden;
+}
+.path-card.alt { background: var(--navy3); }
+.path-card::after {
+  content: '';
+  position: absolute;
+  right: -30px;
+  top: -30px;
+  width: 150px;
+  height: 150px;
+  border: 1px solid rgba(184,130,26,0.06);
+  transform: rotate(20deg);
+  pointer-events: none;
+}
+.path-eyebrow {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold2);
+  margin-bottom: 10px;
+}
+.path-card h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 16px;
+}
+.path-rule {
+  height: 1px;
+  background: linear-gradient(to right, var(--gold), transparent);
+  margin-bottom: 18px;
+}
+.path-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 12px;
+  font-size: 14.5px;
+  color: rgba(255,255,255,0.75);
+  line-height: 1.55;
+}
+.path-item .arrow {
+  color: var(--gold2);
+  font-weight: 600;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+/* ── VALUE GAP ── */
+.gap-box {
+  background: var(--cream);
+  padding: 32px 36px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: center;
+}
+.gap-metrics {}
+.gap-row {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+.gap-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1;
+}
+.gap-num.low { color: var(--red); }
+.gap-num.high { color: var(--green); }
+.gap-label {
+  font-size: 14px;
+  color: var(--muted);
+}
+.gap-insight {
+  font-size: 16px;
+  color: var(--ink2);
+  line-height: 1.7;
+}
+.gap-insight strong {
+  color: var(--gold);
+}
+
+/* ── PHASES ── */
+.phases-stack { display: flex; flex-direction: column; gap: 12px; }
+.phase-card {
+  background: var(--navy);
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  overflow: hidden;
+}
+.phase-card:nth-child(2) { background: var(--navy2); }
+.phase-card:nth-child(3) { background: var(--navy3); }
+.phase-card:nth-child(4) { background: var(--navy); }
+.phase-left {
+  padding: 24px 28px;
+  border-right: 1px solid rgba(184,130,26,0.15);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.phase-num {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold2);
+  margin-bottom: 6px;
+}
+.phase-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 6px;
+}
+.phase-duration {
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+  color: rgba(255,255,255,0.35);
+}
+.phase-right {
+  padding: 20px 28px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px 24px;
+}
+.phase-item {
+  font-size: 13.5px;
+  color: rgba(255,255,255,0.65);
+  padding: 3px 0;
+}
+.phase-item .a { color: var(--gold2); margin-right: 6px; }
+.phase-gate {
+  grid-column: 1 / -1;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--gold-light);
+  border-top: 1px solid rgba(184,130,26,0.2);
+  padding-top: 8px;
+  margin-top: 4px;
+}
+
+/* ── ARCIM ── */
+.arcim-stack { display: flex; flex-direction: column; gap: 8px; margin-bottom: 28px; }
+.arcim-row {
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  background: var(--cream);
+  overflow: hidden;
+}
+.arcim-letter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #fff;
+}
+.arcim-letter.a { background: var(--gold); }
+.arcim-letter.r { background: #4A7A5A; }
+.arcim-letter.c { background: #5A7A9A; }
+.arcim-letter.i { background: var(--muted); }
+.arcim-letter.m { background: #7A5A5A; }
+.arcim-body { padding: 14px 20px; }
+.arcim-title { font-weight: 600; font-size: 15px; color: var(--ink); margin-bottom: 2px; }
+.arcim-desc { font-size: 13px; color: var(--ink2); line-height: 1.5; }
+
+/* ── PRICING ── */
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 28px;
+}
+.tier-card {
+  background: var(--navy);
+  padding: 32px 28px;
+  text-align: center;
+}
+.tier-card:nth-child(2) { background: var(--navy2); border: 2px solid var(--gold); }
+.tier-card:nth-child(3) { background: var(--navy3); }
+.tier-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold2);
+  margin-bottom: 12px;
+}
+.tier-price {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 36px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 6px;
+}
+.tier-range {
+  font-size: 13px;
+  color: rgba(255,255,255,0.45);
+}
+.pricing-plus {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px 24px;
+  background: rgba(184,130,26,0.06);
+  border-left: 3px solid var(--gold);
+}
+.pricing-plus-item {
+  font-size: 15px;
+  color: var(--ink2);
+}
+.pricing-plus-item strong { color: var(--ink); }
+
+/* ── WHY ARENA ── */
+.why-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 32px;
+}
+.why-item {
+  padding: 20px 24px;
+  border-left: 3px solid transparent;
+  background: var(--cream);
+  transition: border-color 0.2s;
+}
+.why-item:nth-child(1) { border-left-color: var(--gold); }
+.why-item:nth-child(2) { border-left-color: #4A7A5A; }
+.why-item:nth-child(3) { border-left-color: #5A7A9A; }
+.why-item:nth-child(4) { border-left-color: #7A5A5A; }
+.why-item:nth-child(5) { border-left-color: var(--gold2); }
+.why-title { font-weight: 600; font-size: 16px; color: var(--ink); margin-bottom: 4px; }
+.why-desc { font-size: 14px; color: var(--ink2); line-height: 1.55; }
+
+/* ── GUARANTEES ── */
+.guarantee-row {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 18px 0;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+.guarantee-num {
+  font-family: 'DM Mono', monospace;
+  font-weight: 500;
+  font-size: 12px;
+  color: var(--green);
+  background: var(--green-bg);
+  padding: 4px 10px;
+  flex-shrink: 0;
+}
+.guarantee-text { font-size: 15px; color: var(--ink2); line-height: 1.5; }
+.guarantee-text strong { color: var(--ink); }
+
+/* ── CTA ── */
+.cta-box {
+  background: var(--navy);
+  padding: 44px;
+  text-align: center;
+  margin: 40px 0;
+  position: relative;
+  overflow: hidden;
+}
+.cta-box::after {
+  content: '';
+  position: absolute;
+  left: -60px;
+  bottom: -60px;
+  width: 300px;
+  height: 300px;
+  border: 1px solid rgba(184,130,26,0.06);
+  transform: rotate(25deg);
+  pointer-events: none;
+}
+.cta-box h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 34px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 10px;
+}
+.cta-box p {
+  font-size: 16px;
+  color: rgba(255,255,255,0.5);
+  max-width: 500px;
+  margin: 0 auto 24px;
+  line-height: 1.7;
+}
+.cta-btn {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--navy);
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 16px 48px;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+.cta-btn:hover { background: var(--gold2); }
+
+.footer {
+  text-align: center;
+  padding: 28px 0;
+  font-size: 12px;
+  color: var(--smoke);
+}
+.footer strong { color: var(--muted); }
+
+@media print {
+  body { background: #fff; }
+  .page { max-width: 100%; padding: 0 30px; }
+  .cover { break-after: page; }
+  .section { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+
+<!-- ═══════════ COVER ═══════════ -->
+<div class="cover">
+  <div class="cover-inner">
+    <div class="cover-eyebrow">The Arena Partners</div>
+    <h1>Client Offer Sheet</h1>
+    <h1 style="margin-top:-8px"><em>Transferable Exit System™</em></h1>
+    <div class="cover-sub">Confidential · 2026</div>
+  </div>
+</div>
+<div class="gold-rule"></div>
+
+<!-- Stat cards -->
+<div class="stat-row">
+  <div class="stat-card">
+    <div class="stat-num">4</div>
+    <div class="stat-label">Engagement<br>Phases</div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-num">2</div>
+    <div class="stat-label">Exit Path<br>Options</div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-num">18+</div>
+    <div class="stat-label">Month<br>Engagement</div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-num">27</div>
+    <div class="stat-label">Defined<br>Deliverables</div>
+  </div>
+</div>
+
+<!-- ═══════════ CLIENT WE SERVE ═══════════ -->
+<div class="page">
+  <div class="section">
+    <div class="section-eyebrow">The Client We Serve</div>
+    <h2>Service-based business owners.<br>$5M–$50M revenue.</h2>
+    <p class="section-intro">55+ years old. 15–35 years building. Ready to think about what's next — but nobody in their life is having the right conversation with them.</p>
+
+    <div class="profile-stats">
+      <div class="profile-stat">
+        <div class="profile-stat-num">80–90%</div>
+        <div class="profile-stat-desc">of net worth locked in the business</div>
+      </div>
+      <div class="profile-stat">
+        <div class="profile-stat-num">60%</div>
+        <div class="profile-stat-desc">have no plan for life after selling</div>
+      </div>
+      <div class="profile-stat">
+        <div class="profile-stat-num">75%</div>
+        <div class="profile-stat-desc">regret the sale within 12 months</div>
+      </div>
+      <div class="profile-stat">
+        <div class="profile-stat-num">93.5%</div>
+        <div class="profile-stat-desc">of listed businesses never sell</div>
+      </div>
+    </div>
+
+    <div class="quote-box">
+      <blockquote>"Your business is not valuable because it's profitable. It's valuable because someone else can run it. That's the difference between a business and a job with your name on the door."</blockquote>
+      <cite>— Jean Hardy, Co-Founder & Operations, The Arena Partners</cite>
+    </div>
+  </div>
+
+  <!-- ═══════════ TWO PATHS ═══════════ -->
+  <div class="section">
+    <div class="section-eyebrow">The Two Paths</div>
+    <h2>Two ways to engage.<br><em>One standard of work.</em></h2>
+    <p class="section-intro">Both paths include all four phases. Both begin with the Exit Risk Assessment. Both carry the same retainer, the same C-Advisor commitment, and the same deliverables. The difference is the exit structure — who owns the business at the end.</p>
+
+    <div class="paths-grid">
+      <div class="path-card">
+        <div class="path-eyebrow">Path One</div>
+        <h3>Advisory &amp; Exit Management</h3>
+        <div class="path-rule"></div>
+        <div class="path-item"><span class="arrow">→</span> Full four-phase Transferable Exit System™ engagement</div>
+        <div class="path-item"><span class="arrow">→</span> Retainer: $14,500–$21,500/mo (3 tiers by revenue band)</div>
+        <div class="path-item"><span class="arrow">→</span> 14.8% net profit participation on lift above baseline</div>
+        <div class="path-item"><span class="arrow">→</span> 3% exit participation at close</div>
+        <div class="path-item"><span class="arrow">→</span> 18+ month engagement duration</div>
+        <div class="path-item"><span class="arrow">→</span> You remain the owner. We position and sell.</div>
+      </div>
+
+      <div class="path-card alt">
+        <div class="path-eyebrow">Path Two — Trek One Capital</div>
+        <h3>Acquisition &amp; Growth Partnership</h3>
+        <div class="path-rule"></div>
+        <div class="path-item"><span class="arrow">→</span> Full four-phase Transferable Exit System™ engagement</div>
+        <div class="path-item"><span class="arrow">→</span> Same retainer: $14,500–$21,500/mo (3 tiers by revenue band)</div>
+        <div class="path-item"><span class="arrow">→</span> 14.8% net profit participation on lift above baseline</div>
+        <div class="path-item"><span class="arrow">→</span> Trek One Capital (Brandon Davis, Founder) acquires controlling interest at exit</div>
+        <div class="path-item"><span class="arrow">→</span> Family royalty structure on net revenue post-close</div>
+        <div class="path-item"><span class="arrow">→</span> Legacy protections written into the partnership agreement</div>
+        <div class="path-item"><span class="arrow">→</span> Owner exits operations; Arena scales the business</div>
+      </div>
+    </div>
+
+    <!-- Value Gap -->
+    <div class="gap-box">
+      <div class="gap-metrics">
+        <div class="section-eyebrow" style="margin-bottom:16px">The Value Gap</div>
+        <div class="gap-row">
+          <div class="gap-num low">2.0–3.5×</div>
+          <div class="gap-label">Unprepared, owner-dependent multiple</div>
+        </div>
+        <div class="gap-row">
+          <div class="gap-num high">4.5–6.0×</div>
+          <div class="gap-label">Transferable, prepared business multiple</div>
+        </div>
+      </div>
+      <div class="gap-insight">
+        On $1M EBITDA, that's a <strong>$2M business vs. a $5.8M business</strong>.<br><br>
+        Same company. Same owner. Different preparation.<br><br>
+        <strong>$3.8M gap — closed by the Transferable Exit System™.</strong>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ THE METHOD ═══════════ -->
+  <div class="section">
+    <div class="section-eyebrow">The Transferable Method™</div>
+    <h2>Vision → Document → Scale → Exit</h2>
+    <p class="section-intro">Never in reverse. Never skipping steps. Four phases. 27 defined deliverables. A dedicated C-Advisor — an embedded COO-level operator — deployed to your business for 18+ months.</p>
+
+    <div class="phases-stack">
+      <div class="phase-card">
+        <div class="phase-left">
+          <div class="phase-num">Phase 0</div>
+          <div class="phase-name">Align</div>
+          <div class="phase-duration">Weeks 1–3</div>
+        </div>
+        <div class="phase-right">
+          <div class="phase-item"><span class="a">→</span> Arena Operating System™ install</div>
+          <div class="phase-item"><span class="a">→</span> Vision/Traction Organizer (V/TO)</div>
+          <div class="phase-item"><span class="a">→</span> Accountability chart</div>
+          <div class="phase-item"><span class="a">→</span> Core values scorecard</div>
+          <div class="phase-item"><span class="a">→</span> Founder Dependency Score baseline</div>
+          <div class="phase-item"><span class="a">→</span> Level 10 meetings begin</div>
+        </div>
+      </div>
+      <div class="phase-card">
+        <div class="phase-left">
+          <div class="phase-num">Phase 1</div>
+          <div class="phase-name">Document &amp; Save</div>
+          <div class="phase-duration">Weeks 3–10</div>
+        </div>
+        <div class="phase-right">
+          <div class="phase-item"><span class="a">→</span> Back-office process map</div>
+          <div class="phase-item"><span class="a">→</span> 7-Element SOPs</div>
+          <div class="phase-item"><span class="a">→</span> Financial spend analysis</div>
+          <div class="phase-item"><span class="a">→</span> AIS savings plan scoped</div>
+          <div class="phase-item"><span class="a">→</span> Value Gap Calculator</div>
+          <div class="phase-item"><span class="a">→</span> Exit Readiness Scorecard</div>
+          <div class="phase-gate">GATE: SOPs built. AIS plan scoped. Value Gap baseline set.</div>
+        </div>
+      </div>
+      <div class="phase-card">
+        <div class="phase-left">
+          <div class="phase-num">Phase 2</div>
+          <div class="phase-name">Build</div>
+          <div class="phase-duration">Months 3–12</div>
+        </div>
+        <div class="phase-right">
+          <div class="phase-item"><span class="a">→</span> Company Accountability Matrix (ARCIM)</div>
+          <div class="phase-item"><span class="a">→</span> Critical 10 SOPs</div>
+          <div class="phase-item"><span class="a">→</span> Sales process + marketing funnel</div>
+          <div class="phase-item"><span class="a">→</span> AIS plan execution, testing &amp; deployment</div>
+          <div class="phase-item"><span class="a">→</span> Liberation Team (5 roles)</div>
+          <div class="phase-item"><span class="a">→</span> EBITDA optimization sprint</div>
+          <div class="phase-gate">GATE: SOPs done. AIS live. Team in place. Sales running without founder.</div>
+        </div>
+      </div>
+      <div class="phase-card">
+        <div class="phase-left">
+          <div class="phase-num">Phase 3</div>
+          <div class="phase-name">Scale &amp; Exit</div>
+          <div class="phase-duration">Months 12–18+</div>
+        </div>
+        <div class="phase-right">
+          <div class="phase-item"><span class="a">→</span> Founder stress test (2–4 wk absence)</div>
+          <div class="phase-item"><span class="a">→</span> CIM &amp; exit narrative</div>
+          <div class="phase-item"><span class="a">→</span> Buyer ID &amp; matching (5 types)</div>
+          <div class="phase-item"><span class="a">→</span> Freedom Blueprint</div>
+          <div class="phase-item"><span class="a">→</span> Deal structuring &amp; close</div>
+          <div class="phase-item"><span class="a">→</span> 6 months post-exit advisory free</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ ACCOUNTABILITY ═══════════ -->
+  <div class="section">
+    <div class="section-eyebrow">The Accountability System</div>
+    <h2>ARCIM</h2>
+    <p class="section-intro">Every task, every deliverable, every decision has a clear owner. No ambiguity. No committee.</p>
+
+    <div class="arcim-stack">
+      <div class="arcim-row">
+        <div class="arcim-letter a">A</div>
+        <div class="arcim-body">
+          <div class="arcim-title">Accountable</div>
+          <div class="arcim-desc">Owns the outcome. Answerable if it's done wrong or not done at all. Approves the output.</div>
+        </div>
+      </div>
+      <div class="arcim-row">
+        <div class="arcim-letter r">R</div>
+        <div class="arcim-body">
+          <div class="arcim-title">Responsible</div>
+          <div class="arcim-desc">Does the work. Every task has exactly one R. The person who performs the actual task.</div>
+        </div>
+      </div>
+      <div class="arcim-row">
+        <div class="arcim-letter c">C</div>
+        <div class="arcim-body">
+          <div class="arcim-title">Consulted</div>
+          <div class="arcim-desc">Provides input. Subject-matter experts whose input is required before or during the task.</div>
+        </div>
+      </div>
+      <div class="arcim-row">
+        <div class="arcim-letter i">I</div>
+        <div class="arcim-body">
+          <div class="arcim-title">Informed</div>
+          <div class="arcim-desc">Receives updates. Kept in the loop after the task is complete. One-way communication.</div>
+        </div>
+      </div>
+      <div class="arcim-row">
+        <div class="arcim-letter m">M</div>
+        <div class="arcim-body">
+          <div class="arcim-title">Managed</div>
+          <div class="arcim-desc">Managed by the A. Tasks are delegated, tracked, and quality-controlled by the Accountable person.</div>
+        </div>
+      </div>
+    </div>
+
+    <p style="font-size:15px;color:var(--ink2);line-height:1.7;">We also define a <strong>backup protocol</strong> for every critical role — who steps in if the responsible person is sick, traveling, or unavailable. This eliminates one of the most common buyer objections: <em>"What happens if your operations manager leaves the week after we close?"</em></p>
+  </div>
+
+  <!-- ═══════════ PRICING ═══════════ -->
+  <div class="section">
+    <div class="section-eyebrow">Pricing Structure</div>
+    <h2>Three tiers. <em>One standard of work.</em></h2>
+    <p class="section-intro">Priced by revenue band. Every tier receives the same methodology, the same deliverables, and the same C-Advisor commitment.</p>
+
+    <div class="pricing-grid">
+      <div class="tier-card">
+        <div class="tier-label">Tier 1</div>
+        <div class="tier-price">$14,500<span style="font-size:16px;font-family:'DM Sans';font-weight:400">/mo</span></div>
+        <div class="tier-range">$5M–$15M revenue</div>
+      </div>
+      <div class="tier-card">
+        <div class="tier-label">Tier 2</div>
+        <div class="tier-price">$17,500<span style="font-size:16px;font-family:'DM Sans';font-weight:400">/mo</span></div>
+        <div class="tier-range">$15M–$30M revenue</div>
+      </div>
+      <div class="tier-card">
+        <div class="tier-label">Tier 3</div>
+        <div class="tier-price">$21,500<span style="font-size:16px;font-family:'DM Sans';font-weight:400">/mo</span></div>
+        <div class="tier-range">$30M–$50M revenue</div>
+      </div>
+    </div>
+
+    <p style="font-size:14px;color:var(--muted);margin-bottom:24px;line-height:1.6;padding:12px 16px;background:rgba(184,130,26,0.04);border-left:3px solid var(--gold3);">Pricing is <strong style="color:var(--ink)">per C-Advisor</strong>. Some engagements may benefit from more than one C-Advisor to accelerate the timeline. Your Engagement Lead will recommend the right structure for your situation. Either way — you will always make more money with us than without us.</p>
+
+    <div class="pricing-plus">
+      <div class="pricing-plus-item"><strong>14.8% net profit participation</strong> on lift above baseline (trailing 24-month average or engagement start date, per Baseline Addendum)</div>
+      <div class="pricing-plus-item"><strong>3% exit participation</strong> at close (both paths)</div>
+      <div class="pricing-plus-item"><strong>Both survive 24 months</strong> post-termination. Deposit: first + last month. Monthly in advance.</div>
+    </div>
+
+    <!-- Before / After Value Math -->
+    <div style="margin-top:36px;">
+      <div class="section-eyebrow" style="margin-bottom:16px">What this looks like in real numbers</div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:12px;">
+
+      <!-- Tier 1 math -->
+      <div style="background:var(--cream);padding:24px 20px;">
+        <div style="font-family:'DM Mono',monospace;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);margin-bottom:14px;">Tier 1 · $800K EBITDA</div>
+        <div style="display:flex;align-items:baseline;gap:8px;margin-bottom:6px;">
+          <span style="font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:700;color:var(--red);">$2M</span>
+          <span style="font-size:13px;color:var(--muted);">before (2.5× unprepared)</span>
+        </div>
+        <div style="display:flex;align-items:baseline;gap:8px;margin-bottom:12px;">
+          <span style="font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:700;color:var(--green);">$4.4M</span>
+          <span style="font-size:13px;color:var(--muted);">after (5.5× prepared)</span>
+        </div>
+        <div style="border-top:1px solid rgba(0,0,0,0.08);padding-top:10px;">
+          <div style="font-size:13px;color:var(--ink2);margin-bottom:6px;"><strong style="color:var(--gold);">+$2.4M</strong> in enterprise value created</div>
+          <div style="font-size:13px;color:var(--muted);">Engagement cost: $261K · <strong style="color:var(--green);">~9× ROI</strong></div>
+        </div>
+      </div>
+
+      <!-- Tier 2 math -->
+      <div style="background:var(--cream);padding:24px 20px;border:2px solid var(--gold);">
+        <div style="font-family:'DM Mono',monospace;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);margin-bottom:14px;">Tier 2 · $2M EBITDA</div>
+        <div style="display:flex;align-items:baseline;gap:8px;margin-bottom:6px;">
+          <span style="font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:700;color:var(--red);">$5M</span>
+          <span style="font-size:13px;color:var(--muted);">before (2.5× unprepared)</span>
+        </div>
+        <div style="display:flex;align-items:baseline;gap:8px;margin-bottom:12px;">
+          <span style="font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:700;color:var(--green);">$11M</span>
+          <span style="font-size:13px;color:var(--muted);">after (5.5× prepared)</span>
+        </div>
+        <div style="border-top:1px solid rgba(0,0,0,0.08);padding-top:10px;">
+          <div style="font-size:13px;color:var(--ink2);margin-bottom:6px;"><strong style="color:var(--gold);">+$6M</strong> in enterprise value created</div>
+          <div style="font-size:13px;color:var(--muted);">Engagement cost: $315K · <strong style="color:var(--green);">~19× ROI</strong></div>
+        </div>
+      </div>
+
+      <!-- Tier 3 math -->
+      <div style="background:var(--cream);padding:24px 20px;">
+        <div style="font-family:'DM Mono',monospace;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);margin-bottom:14px;">Tier 3 · $4M EBITDA</div>
+        <div style="display:flex;align-items:baseline;gap:8px;margin-bottom:6px;">
+          <span style="font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:700;color:var(--red);">$10M</span>
+          <span style="font-size:13px;color:var(--muted);">before (2.5× unprepared)</span>
+        </div>
+        <div style="display:flex;align-items:baseline;gap:8px;margin-bottom:12px;">
+          <span style="font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:700;color:var(--green);">$22M</span>
+          <span style="font-size:13px;color:var(--muted);">after (5.5× prepared)</span>
+        </div>
+        <div style="border-top:1px solid rgba(0,0,0,0.08);padding-top:10px;">
+          <div style="font-size:13px;color:var(--ink2);margin-bottom:6px;"><strong style="color:var(--gold);">+$12M</strong> in enterprise value created</div>
+          <div style="font-size:13px;color:var(--muted);">Engagement cost: $387K · <strong style="color:var(--green);">~31× ROI</strong></div>
+        </div>
+      </div>
+
+    </div>
+    <p style="font-size:12px;color:var(--smoke);line-height:1.6;">Based on midpoint EBITDA for each revenue band. Unprepared multiple: 2.5× (owner-dependent, undocumented, no succession plan). Prepared multiple: 5.5× (transferable, documented, systems in place, clean financials). Actual multiples vary by industry, market conditions, and buyer type. These are illustrative — your diagnostic call will include a specific estimate for your business.</p>
+  </div>
+
+  <!-- ═══════════ WHY THE ARENA ═══════════ -->
+  <div class="section">
+    <div class="section-eyebrow">Why The Arena</div>
+    <h2>We have done this.<br><em>That is the difference.</em></h2>
+    <p class="section-intro">We are not theorists. The founding team has personally built, acquired, operated, and exited businesses in the lower middle market. When we sit across the table from you, we are not applying a framework from a textbook. We are bringing receipts.</p>
+
+    <div class="why-grid">
+      <div class="why-item">
+        <div class="why-title">We Listen First</div>
+        <div class="why-desc">Most advisors show up with a template. We show up with questions. Everything we build is in your image — your vision, your people, your definition of success.</div>
+      </div>
+      <div class="why-item">
+        <div class="why-title">We Execute, Not Just Advise</div>
+        <div class="why-desc">We deploy a C-Advisor — an embedded COO-level operator — into your business for 18+ months. Not advice. Execution. We do the work.</div>
+      </div>
+      <div class="why-item">
+        <div class="why-title">Self-Funded Through Savings</div>
+        <div class="why-desc">AIS managed services reduce back-office costs. The savings fund the engagement. You don't write a check for consulting — you redirect money you're already spending.</div>
+      </div>
+      <div class="why-item">
+        <div class="why-title">Your Interests Before Our Fees</div>
+        <div class="why-desc">We will not recommend a path we would not take ourselves. We do not do deals we would not recommend to our own families. If it's not right for you, we don't do it.</div>
+      </div>
+      <div class="why-item">
+        <div class="why-title">Legacy Is Non-Negotiable</div>
+        <div class="why-desc">Your employees, your name, and your community are protected by structure — not by promises. We have operator credibility because we have built, navigated crises, and taken businesses to exit ourselves.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ GUARANTEES ═══════════ -->
+  <div class="section">
+    <div class="section-eyebrow">Three Guarantees</div>
+    <h2>Skin in the game. <em>In writing.</em></h2>
+
+    <div class="guarantee-row">
+      <div class="guarantee-num">01</div>
+      <div class="guarantee-text"><strong>Savings Commitment:</strong> We commit to identifying AIS back-office savings (up to 50% reduction) that offset the monthly retainer. SOPs are built in Phase 1. AIS creates the execution plan, tests, and deploys in Phase 2. Specifics documented in the Baseline Addendum — tracked and reported monthly.</div>
+    </div>
+    <div class="guarantee-row">
+      <div class="guarantee-num">02</div>
+      <div class="guarantee-text"><strong>Value Creation Commitment:</strong> Every deliverable is designed to close the gap between your current enterprise value and your Transferable Enterprise Value. We track progress through the Founder Dependency Score and Value Gap Calculator — both re-measured quarterly so you can see the movement.</div>
+    </div>
+    <div class="guarantee-row">
+      <div class="guarantee-num">03</div>
+      <div class="guarantee-text"><strong>Anti-Regret Guarantee:</strong> 6 months of post-exit advisory at no additional charge. We don't disappear after close. We stay until you're settled, your team is stable, and your Freedom Blueprint is activated.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════ CTA ═══════════ -->
+<div class="page">
+  <div class="cta-box">
+    <h2>Book a Diagnostic Call</h2>
+    <p>30 minutes. No pitch. No slides. Just your risk score and what it means for your exit timeline.</p>
+    <a href="#" class="cta-btn">Schedule Your Call →</a>
+  </div>
+</div>
+
+<div class="footer">
+  <strong>The Arena Partners</strong><br>
+  3555 Timmons Ln, Suite 1140, Houston, TX 77027<br>
+  Confidential · For Authorized Recipients Only · 2026
+</div>
+
+</body>
+</html>
